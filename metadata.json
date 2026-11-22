@@ -1,0 +1,6 @@
+{
+  "name": "TierList Chaos — Alphabette",
+  "description": "Créateur de Tier Lists (S, A, B, C, D, Poubelle) ultra-rapide sur mobile avec commentateur IA Roast Engine en direct, générateur de thèmes IA et mode défi entre amis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

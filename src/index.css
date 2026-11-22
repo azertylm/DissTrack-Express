@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Mode BIG : Agrandit uniquement le contenu principal sous la double barre */
+.alphabette-big-mode {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.alphabette-big-mode .tier-card-title {
+  font-size: 17px !important;
+  line-height: 1.25 !important;
+}
+
+.alphabette-big-mode .roast-bubble-text {
+  font-size: 19px !important;
+  line-height: 1.5 !important;
+}
+
+/* Mode Simple : Épure les effets secondaires pour une lisibilité maximale */
+.alphabette-simple-mode .neon-glow {
+  box-shadow: none !important;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
