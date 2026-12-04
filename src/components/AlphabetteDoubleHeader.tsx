@@ -626,7 +626,7 @@ export const AlphabetteDoubleHeader: React.FC<AlphabetteDoubleHeaderProps> = ({
                 <div className="mt-[14px] space-y-[12px] text-[14px] leading-relaxed">
                   <div className="p-[14px] rounded-[14px] bg-amber-500/10 border border-amber-500/40">
                     <p className="font-bold text-amber-500 dark:text-amber-400 text-[15px]">
-                      Lancement de l’abonnement payant le 7 mai :
+                      Début de l’abonnement payant le  7 mai 2027 :
                     </p>
                     <ul className="mt-[8px] space-y-[6px] font-semibold">
                       <li>• 15 € / an pour une appli au choix</li>
