@@ -606,7 +606,7 @@ export const AlphabetteDoubleHeader: React.FC<AlphabetteDoubleHeaderProps> = ({
               </div>
             )}
 
-            {/* Modale : Abonnement (7 mai : 15€ / an ou 40€ / an) */}
+            {/* Modale : Abonnement (7 mai : 15 € / an par application) */}
             {activeModal === 'subscription' && (
               <div>
                 <div className="flex items-center justify-between pb-[12px] border-b border-slate-500/20">
@@ -630,7 +630,6 @@ export const AlphabetteDoubleHeader: React.FC<AlphabetteDoubleHeaderProps> = ({
                     </p>
                     <ul className="mt-[8px] space-y-[6px] font-semibold">
                       <li>• 15 € / an pour une appli au choix</li>
-                      <li>• 40 € / an pour toutes les applis de la suite Alphabette</li>
                     </ul>
                   </div>
                   <p className="text-slate-600 dark:text-slate-300 text-[13.5px]">
