@@ -16,7 +16,7 @@ import {
   Users,
   Wand2,
 } from 'lucide-react';
-import { AlphabetteDoubleHeader } from './components/AlphabetteDoubleHeader';
+
 import {
   PRESET_PACKS,
   TIER_DEFINITIONS,
@@ -667,17 +667,7 @@ export default function App() {
         isDark ? 'bg-[#090d16] text-slate-100' : 'bg-[#f8fafc] text-slate-900'
       }`}
     >
-      {/* MANDATORY ALPHABETTE DOUBLE HEADER (PIXEL-LOCKED) */}
-      <AlphabetteDoubleHeader
-        isDark={isDark}
-        onToggleDark={() => setIsDark((d) => !d)}
-        isBigMode={isBigMode}
-        onToggleBigMode={() => setIsBigMode((b) => !b)}
-        isSimpleMode={isSimpleMode}
-        onToggleSimpleMode={() => setIsSimpleMode((s) => !s)}
-        onResetToHome={() => handleSelectPack(PRESET_PACKS[0])}
-        getSpeechText={getSpeechText}
-      />
+
 
       {/* MAIN CONTENT (Scales cleanly with BIG mode & Simple mode) */}
       <main
